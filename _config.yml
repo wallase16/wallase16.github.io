@@ -1,0 +1,8 @@
+title: AI-Native Security Research
+author: wallase16
+email: your-email@example.com
+description: Portfolio of vulnerability research, highlighting AI-assisted bug hunts and deep methodology.
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
